@@ -1,5 +1,27 @@
 # SM-OS Mini
 
+Thử nghiệm môi trường chạy mô-đun trên vi điều khiển.
+
+**ESP32-S3 · ESP-IDF**　·　[Trang dự án](https://minhduchd-mds.github.io/sm-os-mini/)　·　[CI](https://github.com/minhduchd-mds/SM-OS-mini/actions)
+
+## Trải nghiệm chính
+
+Khởi tạo hệ thống → Chọn mô-đun → Theo dõi tài nguyên.
+
+> Nền tảng nghiên cứu phần cứng.
+
+## Bắt đầu
+
+Đọc [Project status](#project-status) và kiểm tra phiên bản ESP-IDF trước khi thử trên thiết bị.
+
+## Cấu trúc chính
+
+[`components/`](components/)　·　[`main/`](main/)　·　[`tests/`](tests/)
+
+---
+
+## Tài liệu kỹ thuật
+
 [![ESP-IDF CI/CD](https://github.com/minhduchd-mds/SM-OS-mini/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/minhduchd-mds/SM-OS-mini/actions/workflows/ci-cd.yml)
 
 > **A lightweight programmable hardware operating system research project for ESP32-S3 and other memory-constrained embedded devices.**
