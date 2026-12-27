@@ -1,22 +1,22 @@
 # SM-OS Mini
 
-Thử nghiệm môi trường chạy mô-đun trên vi điều khiển.
+> Nghiên cứu hệ thống nhúng mô-đun trên ESP32-S3 · Research prototype
 
-**ESP32-S3 · ESP-IDF**　·　[Trang dự án](https://minhduchd-mds.github.io/sm-os-mini/)　·　[CI](https://github.com/minhduchd-mds/SM-OS-mini/actions)
+SM-OS Mini nghiên cứu cách quản lý tài nguyên phần cứng và chẩn đoán bộ nhớ trên vi điều khiển. Firmware V0.1 có khởi tạo hệ thống, sổ đăng ký tài nguyên và nhật ký heap; môi trường giao diện hiện mới là mẫu mô phỏng.
 
-## Trải nghiệm chính
+| Đã triển khai | Mô phỏng | Định hướng nghiên cứu |
+| --- | --- | --- |
+| Boot, board profile, resource registry, diagnostics | Dashboard và luồng quản lý mô-đun với dữ liệu mẫu lưu tại trình duyệt | Lifecycle supervisor, thiết bị tháo lắp, bus chia sẻ, safe mode |
 
-Khởi tạo hệ thống → Chọn mô-đun → Theo dõi tài nguyên.
-
-> Nền tảng nghiên cứu phần cứng.
+[Trang dự án](https://minhduchd-mds.github.io/sm-os-mini/) · [UI prototype](ui-prototype/index.html) · [CI](https://github.com/minhduchd-mds/SM-OS-mini/actions) · [Project 2027 design & evidence](docs/PROJECT_2027_SHOWCASE.md)
 
 ## Bắt đầu
 
-Đọc [Project status](#project-status) và kiểm tra phiên bản ESP-IDF trước khi thử trên thiết bị.
+Đọc [Project status](#project-status) và kiểm tra phiên bản ESP-IDF trước khi thử trên thiết bị; không coi dữ liệu mẫu trong UI là đo đạc phần cứng thực tế.
 
 ## Cấu trúc chính
 
-[`components/`](components/)　·　[`main/`](main/)　·　[`tests/`](tests/)
+[`components/`](components/) · [`main/`](main/) · [`tests/`](tests/) · [`ui-prototype/`](ui-prototype/)
 
 ---
 
